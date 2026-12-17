@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SmartLink — URL Shortener</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <main class="container">
+    <header class="header">
+      <div class="brand"><span class="brand-icon">↗</span><span>SmartLink</span></div>
+      <span class="tag">URL SHORTENER + ANALYTICS</span>
+    </header>
+
+    <section class="hero">
+      <p class="eyebrow">MAKE EVERY LINK COUNT</p>
+      <h1>Short links.<br><span>Clear insights.</span></h1>
+      <p class="sub">Turn long URLs into shareable links and understand how people engage with them.</p>
+    </section>
+
+    <section class="panel">
+      <form id="shorten-form">
+        <label for="url-input">Paste your long URL</label>
+        <div class="input-row">
+          <input id="url-input" type="url" placeholder="https://example.com/your/very/long/link" required>
+          <button type="submit" id="shorten-button">Shorten URL</button>
+        </div>
+        <p class="hint">Only valid http:// and https:// links are accepted.</p>
+      </form>
+      <div id="result" class="result hidden" aria-live="polite"></div>
+      <p id="message" class="message" aria-live="polite"></p>
+    </section>
+
+    <section class="section-heading">
+      <div><p class="eyebrow">YOUR WORKSPACE</p><h2>Recent links</h2></div>
+      <button class="button-ghost" id="refresh-button" type="button">↻ Refresh</button>
+    </section>
+    <section id="links" class="links"><div class="empty">Loading your links…</div></section>
+
+    <footer>SmartLink · Built with Java, Spring Boot and MySQL</footer>
+  </main>
+  <script src="/app.js"></script>
+</body>
+</html>
